@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Model checkpoints (large binary files, use Git LFS or exclude)
+checkpoints/*
+!checkpoints/.gitkeep
+*.pth
+*.pt
+
+# Data files (too large)
+data/*
+!data/.gitkeep
+!data/*.sample
+
+# Logs and results
+logs/*
+!logs/.gitkeep
+results/*
+!results/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Keep directory structures
+!checkpoints/.gitkeep
+!data/.gitkeep
+!logs/.gitkeep
+!results/.gitkeep

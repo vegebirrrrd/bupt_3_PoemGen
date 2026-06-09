@@ -1,0 +1,98 @@
+{
+  "lstm": [
+    {
+      "mode": "acrostic",
+      "start": "深度学习",
+      "poem": "。",
+      "formatted": "。"
+    },
+    {
+      "mode": "acrostic",
+      "start": "人工智能",
+      "poem": "。",
+      "formatted": "。"
+    },
+    {
+      "mode": "continue",
+      "start": "白日",
+      "poem": "白日，白雲起兮天地明。。",
+      "formatted": "白日，白雲起兮天地明\n。\n。"
+    },
+    {
+      "mode": "continue",
+      "start": "春风",
+      "poem": "春风。。",
+      "formatted": "春风。\n。"
+    },
+    {
+      "mode": "free",
+      "start": "",
+      "poem": "。",
+      "formatted": "。"
+    }
+  ],
+  "gru": [
+    {
+      "mode": "acrostic",
+      "start": "深度学习",
+      "poem": "深山橫水碧，度嶂清溪流。学水浮雲水，习山橫水濱。。",
+      "formatted": "深山橫水碧\n，度嶂清溪流\n。\n学水浮雲水\n，习山橫水濱\n。\n。"
+    },
+    {
+      "mode": "acrostic",
+      "start": "人工智能",
+      "poem": "人不知，工夫子，智之其生不可以，能使君臣自古來。。",
+      "formatted": "人不知，工夫子\n，智之其生不可以\n，能使君臣自古來\n。\n。"
+    },
+    {
+      "mode": "continue",
+      "start": "白日",
+      "poem": "白日，青山雲外山川上。不見江湖無限人，幾迴船動三千里。。",
+      "formatted": "白日，青山雲外山川上\n。\n不見江湖無限人\n，幾迴船動三千里\n。\n。"
+    },
+    {
+      "mode": "continue",
+      "start": "春风",
+      "poem": "春风。風吹水，石長沙，白雲山。。",
+      "formatted": "春风。\n風吹水，石長沙\n，白雲山。\n。"
+    },
+    {
+      "mode": "free",
+      "start": "",
+      "poem": "雲山不斷，水水流流。。",
+      "formatted": "雲山不斷，水水流流\n。\n。"
+    }
+  ],
+  "gru2": [
+    {
+      "mode": "acrostic",
+      "start": "深度学习",
+      "poem": "。",
+      "formatted": "。"
+    },
+    {
+      "mode": "acrostic",
+      "start": "人工智能",
+      "poem": "人知天際遠，工爲海中聞。智士非人說，能言有俗情。。",
+      "formatted": "人知天際遠\n，工爲海中聞\n。\n智士非人說\n，能言有俗情\n。\n。"
+    },
+    {
+      "mode": "continue",
+      "start": "白日",
+      "poem": "白日。白雲飛飛，白雲飛入。。",
+      "formatted": "白日。\n白雲飛飛，白雲飛入\n。\n。"
+    },
+    {
+      "mode": "continue",
+      "start": "春风",
+      "poem": "春风。水流水，白雲間，行人不可知。。",
+      "formatted": "春风。\n水流水，白雲間\n，行人不可知\n。\n。"
+    },
+    {
+      "mode": "free",
+      "start": "",
+      "poem": "風波通白日，山色落青雲。日暮青山遠，山寒白草生。長生一千里，一夜不歸歸。。",
+      "formatted": "風波通白日\n，山色落青雲\n。\n日暮青山遠\n，山寒白草生\n。\n長生一千里\n，一夜不歸歸\n。\n。"
+    }
+  ]
+}
